@@ -1,0 +1,73 @@
+!! K03 Near spelling: got READY  | key REVIEW NAME 
+      p1 मृत्यु प्रमाण / Proof of Death ['death_record'] {'certificate_name': 'Peter Lobo', 'certificate_death_date': '03/05/2024'}
+      p2 Personal Identification ['identity_proof'] {'identity_name': 'Agnes Lobo', 'identity_age': 50}
+      p3 Nominee Registration Slip ['nomination'] {'nomination_member': 'Peter Lobo', 'nomination_nominee': 'Agnes Lobo', 'nomination_age': 50, 'nominee_count': 1}
+      p4 Statement of Account ['bank_account_page'] {'passbook_holder': 'Agnes Lobo', 'passbook_ifsc': 'TEST0532962', 'passbook_account': '855182727585699'}
+      p5 EPF Account Statement ['member_record'] {'member_record_name': 'Peter Lobo', 'member_record_uan': '992450592066'}
+      p6 मृत्यु प्रमाण / Proof of Death ['death_record'] {'certificate_name': 'Peter Lobo', 'certificate_death_date': '03/05/2024'}
+      Claim form Nominee Claim Request ['claim_form'] {'claim_member': 'Peter Lobo', 'claim_claimant': 'Agnes Lobo', 'claim_uan': '992450592066', 'claim_death_date': '03/05/2024', 'claim_account': '855182727585699', 'claim_ifsc': 'TEST0532962'}
+   K04 Account digits swapped: got ACTION ACCOUNT READ_F | key ACTION ACCOUNT 
+      p1 EPF Account Statement ['member_record'] {'member_record_name': 'Bikash Dutta', 'member_record_uan': '999859043048'}
+      p2 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Bikash Dutta', 'certificate_death_date': '05/08/2025'}
+      p3 Account Holder Information ['bank_account_page'] {'passbook_holder': 'Rupa Dutta', 'passbook_ifsc': 'TEST0407555', 'passbook_account': '221674445820802'}
+      p4 परिचय पत्र / Identity Document ['identity_proof'] {'member_record_name': 'Rupa Dutta', 'identity_name': 'Rupa Dutta', 'identity_age': 40}
+      p5 नामिती विवरण / Nominee Details ['nomination'] {'nomination_member': 'Bikash Dutta', 'nomination_nominee': 'Rupa Dutta', 'nomination_age': 40, 'nominee_count': 1}
+      p6 EPF Account Statement ['member_record'] {'member_record_name': 'Bikash Dutta', 'member_record_uan': '999859043048'}
+      Claim form Claim for Provident Fund of Deceased Member ['claim_form'] {'claim_claimant': 'Rupa Dutta', 'claim_uan': '999859043048', 'claim_death_date': '05/08/2025', 'claim_account': '221674445820820', 'claim_ifsc': 'TEST0407555'}
+   K05 Date digits swapped: got ACTION ACCOUNT DATE READ_F | key ACTION DATE 
+      p1 परिचय पत्र / Identity Document ['identity_proof'] {'member_record_name': 'Selvi Pillai', 'identity_name': 'Selvi Pillai', 'identity_age': 37}
+      p2 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Murugan Pillai', 'certificate_death_date': '12/05/2025'}
+      p3 सदस्य विवरण / Member Details ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '993396867632'}
+      p4 नामिती विवरण / Nominee Details ['nomination'] {'nomination_member': 'Murugan Pillai', 'nomination_nominee': 'Selvi Pillai', 'nomination_age': 37, 'nominee_count': 1}
+      p5 Statement of Account ['bank_account_page'] {'passbook_holder': 'Selvi Pillai', 'passbook_ifsc': 'TEST0349091', 'passbook_account': '184731879454'}
+      p6 परिचय पत्र / Identity Document ['identity_proof'] {'member_record_name': 'Selvi Pillai', 'identity_name': 'Selvi Pillai', 'identity_age': 37}
+      Claim form Nominee Claim Request ['claim_form'] {'claim_claimant': 'Selvi Pillai', 'claim_uan': '993396867632', 'claim_death_date': '21/05/2025', 'claim_ifsc': 'TEST0349091'}
+   K09 Death date hidden: got REVIEW READ_D READ_F | key REVIEW READ_D 
+      p1 EPF Account Statement ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '990209767479'}
+      p2 नामिती विवरण / Nominee Details ['nomination'] {'nomination_member': 'Murugan Pillai', 'nomination_nominee': 'Selvi Pillai', 'nomination_age': 32, 'nominee_count': 1}
+      p3 Personal Identification ['identity_proof'] {'member_record_name': 'Selvi Pillai', 'identity_name': 'Selvi Pillai', 'identity_age': 32}
+      p4 Statement of Account ['bank_account_page'] {'passbook_holder': 'Selvi Pillai', 'passbook_ifsc': 'TEST0327703', 'passbook_account': '489444046063341'}
+      p5 None ['death_record'] {'certificate_name': 'Murugan Pillai'}
+      p6 EPF Account Statement ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '990209767479'}
+      Claim form मृत्यु दावा आवेदन / Death Claim Request ['claim_form'] {'claim_claimant': 'Selvi Pillai', 'claim_uan': '990209767479', 'claim_death_date': '20/03/2025', 'claim_account': '489444046063341', 'claim_ifsc': 'TEST0327703'}
+!! K10 Clean: got REVIEW READ_F | key READY  
+      p1 EPF Account Statement ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '998598592566'}
+      p2 Statement of Account ['bank_account_page'] {'passbook_holder': 'Selvi Pillai', 'passbook_ifsc': 'TEST0278850', 'passbook_account': '091401703607'}
+      p3 नामिती विवरण / Nominee Details ['nomination'] {'nomination_member': 'Murugan Pillai', 'nomination_nominee': 'Selvi Pillai', 'nomination_age': 36, 'nominee_count': 1}
+      p4 Citizen Card (Specimen) ['identity_proof'] {'member_record_name': 'Selvi Pillai', 'identity_name': 'Selvi Pillai', 'identity_age': 36}
+      p5 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Murugan Pillai', 'certificate_death_date': '09/04/2025'}
+      p6 EPF Account Statement ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '998598592566'}
+      Claim form Nominee Claim Request ['claim_form'] {'claim_claimant': 'Selvi Pillai', 'claim_uan': '998598592566', 'claim_death_date': '09/04/2025', 'claim_account': '091401703607', 'claim_ifsc': 'TEST0278850'}
+   K11 Account hidden: got REVIEW ACCOUNT READ_B | key REVIEW READ_B 
+      p1 Statement of Account ['bank_account_page'] {'passbook_holder': 'Rupa Dutta', 'passbook_ifsc': 'TEST0102968'}
+      p2 Citizen Card (Specimen) ['identity_proof'] {'identity_name': 'Rupa Dutta', 'identity_age': 51}
+      p3 सदस्य विवरण / Member Details ['member_record'] {'member_record_name': 'Bikash Dutta', 'member_record_uan': '999523291000'}
+      p4 Member Nomination Record ['nomination'] {'nomination_member': 'Bikash Dutta', 'nomination_nominee': 'Rupa Dutta', 'nomination_age': 51, 'nominee_count': 1}
+      p5 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Bikash Dutta', 'certificate_death_date': '04/03/2025'}
+      p6 Statement of Account ['bank_account_page'] {'passbook_holder': 'Rupa Dutta', 'passbook_ifsc': 'TEST0102968'}
+      Claim form Claim for Provident Fund of Deceased Member ['claim_form'] {'claim_member': 'Bikash Dutta', 'claim_claimant': 'Rupa Dutta', 'claim_uan': '999523291000', 'claim_death_date': '04/03/2025', 'claim_account': '013835763120440', 'claim_ifsc': 'TEST0102968'}
+!! K13 Clean: got REVIEW ACCOUNT READ_F | key READY  
+      p1 None ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '991617482835'}
+      p2 Member Nomination Record ['nomination'] {'member_record_name': 'Murugan Pillai', 'nomination_member': 'Murugan Pillai', 'nomination_nominee': 'Selvi Pillai', 'nomination_age': 38, 'nominee_count': 1}
+      p3 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Murugan Pillai', 'certificate_death_date': '21/07/2025'}
+      p4 Statement of Account ['bank_account_page'] {'passbook_holder': 'Selvi Pillai', 'passbook_ifsc': 'TEST0925944', 'passbook_account': '650587582671949'}
+      p5 Personal Identification ['identity_proof'] {'identity_name': 'Selvi Pillai', 'identity_age': 38}
+      p6 None ['member_record'] {'member_record_name': 'Murugan Pillai', 'member_record_uan': '991617482835'}
+      Claim form मृत्यु दावा आवेदन / Death Claim Request ['claim_form'] {'claim_claimant': 'Selvi Pillai', 'claim_uan': '991617482835', 'claim_death_date': '21/07/2025', 'claim_ifsc': 'TEST0925944'}
+   K14 Member as holder: got ACTION HOLDER READ_F | key ACTION HOLDER 
+      p1 Statement of Account ['bank_account_page'] {'passbook_holder': 'Hemant Desai', 'passbook_ifsc': 'TEST0695901', 'passbook_account': '327760969532'}
+      p2 Citizen Card (Specimen) ['identity_proof'] {'identity_name': 'Bhavna Desai', 'identity_age': 41}
+      p3 सदस्य विवरण / Member Details ['member_record'] {'member_record_name': 'Hemant Desai', 'member_record_uan': '996822295161'}
+      p4 Member Nomination Record ['member_record', 'nomination'] {'member_record_name': 'Hemant Desai', 'nomination_member': 'Hemant Desai', 'nomination_nominee': 'Bhavna Desai', 'nomination_age': 41, 'nominee_count': 1}
+      p5 मृत्यु प्रमाण / Proof of Death ['death_record'] {'certificate_name': 'Hemant Desai', 'certificate_death_date': '09/02/2024'}
+      p6 Statement of Account ['bank_account_page'] {'passbook_holder': 'Hemant Desai', 'passbook_ifsc': 'TEST0695901', 'passbook_account': '327760969532'}
+      Claim form मृत्यु दावा आवेदन / Death Claim Request ['claim_form'] {'claim_claimant': 'Bhavna Desai', 'claim_uan': '996822295161', 'claim_death_date': '09/02/2024', 'claim_account': '327760969532', 'claim_ifsc': 'TEST0695901'}
+!! K16 Clean: got REVIEW READ_F | key READY  
+      p1 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Rakesh Mishra', 'certificate_death_date': '11/04/2025'}
+      p2 Account Holder Information ['bank_account_page'] {'passbook_holder': 'Sunita Mishra', 'passbook_ifsc': 'TEST0361099', 'passbook_account': '70452371747557'}
+      p3 Provident Fund Membership Slip ['member_record'] {'member_record_name': 'Rakesh Mishra', 'member_record_uan': '994205327068'}
+      p4 Personal Identification ['identity_proof'] {'member_record_name': 'Sunita Mishra', 'identity_name': 'Sunita Mishra', 'identity_age': 49}
+      p5 नामिती विवरण / Nominee Details ['nomination'] {'member_record_name': 'Rakesh Mishra', 'nomination_member': 'Rakesh Mishra', 'nomination_nominee': 'Sunita Mishra', 'nomination_age': 49, 'nominee_count': 1}
+      p6 Certificate of Registration of Death ['death_record'] {'certificate_name': 'Rakesh Mishra', 'certificate_death_date': '11/04/2025'}
+      Claim form Nominee Claim Request ['claim_form'] {'claim_claimant': 'Sunita Mishra', 'claim_uan': '994205327068', 'claim_death_date': '11/04/2025', 'claim_account': '70452371747557', 'claim_ifsc': 'TEST0361099'}
+{'cases': 20, 'status right': 16, 'status and codes right': 11, 'wrongly approved': 1, 'correct packets': 6, 'correct packets approved': 3}

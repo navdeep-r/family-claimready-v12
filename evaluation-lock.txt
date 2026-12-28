@@ -1,0 +1,74 @@
+EVALUATION LOCK, written 2026-12-28 13:37 IST, before any scored run
+
+Workflow:      workflows/final.json   sha256 dbb9c13fcdb2bf8bf4a86d8b2126cf01659f7999b5dd71e3bfe0edb4881234da
+Expected key:  expected.csv           sha256 7ea4b153753c317dd20273ac4b152393ed4eb440fc4f1c8b361fac896649bc1e
+Test files:    two_file/manifest.csv  sha256 178b9dde7e3a44e62cebe7737e6532c0f8da63df6b0bc97149b1b244288363a9
+Scorer:        score.py               sha256 ffc83d4d2136778dd922ebd11dc128e5f3cac69be92035997b8ddcb735881568
+Collector:     tools/collect.py       sha256 d9c6d186ba8fd63fa3bfc4dd300690eb52528e7fa67d8cf4c1a705077a81908b
+
+Panel (15, taken unchanged from the project guide): C11 C13 C14 C15 C17 C18 C23 C27 C29 C31 C34 C35 C36 C39 C40
+
+Rules
+- Each case is run once. The first completed result counts, right or wrong.
+- A run that errors is recorded as ERROR. It is not quietly retried.
+- final.json, the collector and the key do not change after this point.
+
+Known limits on independence, stated in advance
+- The answer key was opened while the project was being explored, before v9 was built.
+- C11, C13, C14 and C15 had been run on an earlier workflow (v8) before this one existed.
+- v9 and v10 were tuned only on C01-C10. No v9 or v10 draft has been run on any panel case.
+- All packets are synthetic and share the same page layouts.
+
+BASELINE LOCK, written 2026-12-28 13:46 IST, after the final-workflow runs and before any scored baseline run
+Workflow:      workflows/baseline.json  sha256 bf0979752ec04d1578d287af0e168f1e59b497d5e7f973e90c719b5d6e09d05e
+Input:         the original one-file packets in evaluation/ (hashes in expected.csv)
+Tuning:        three drafts, run only on C01 and C04 (evidence/dev/*-baseline-*.json)
+Panel:         the same 15 cases, one run each, in panel order. Credits left cover the first eight
+               (C11 C13 C14 C15 C17 C18 C23 C27). The other seven wait for more credits.
+Reading rule:  the last STATUS line is the status and the last CODES line gives the codes.
+               No STATUS line, or a failed step, is recorded as ERROR.
+
+EXTENSION LOCK, written 2026-12-28 15:16 IST, after the 15-case panel was complete and before any run below
+Why:           a second Playground account with 10,000 credits became available (the entrant reports that the
+               organisers allowed this). Baseline cases from C29 onward and everything below ran on it.
+Cases:         every remaining evaluation packet: C12 C16 C19 C20 C21 C22 C24 C25 C26 C28 C30 C32 C33 C37 C38
+Files:         workflows/final.json and workflows/baseline.json, unchanged (hashes above). One run each.
+Reporting:     the 15-case panel stays the primary result (metrics-panel15.txt). The 30-case total is reported
+               beside it whether it is better or worse.
+C20:           this packet has no claim form, so the form upload stays empty. If the Playground will not start
+               without it, C20 is recorded as ERROR for the final workflow.
+
+V11 LOCK, workflow frozen 2026-12-28 15:55 IST, BEFORE the held-out packets below were generated
+Workflow:      workflows/final-v11.json   sha256 3c600458c2215044927bc7c8743c8b9595e39ebe3cb03bacbec952819fd29a71
+Collector:     tools/collect.py           sha256 1b799d8b3be60d5ca65deaadb36e965da51ef4f0d5acbad17b7c49007b0dbb52
+Generator:     tools/make_varied.py       sha256 bae66344a10b7793e2cc23b2b5d6edd44dfbd625a20a7f26b94354f4ec05ca5e, heldout, seed 20262
+Key:           expected-heldout.csv       sha256 f1725023f794a2f3d9a7bf267d9e371bd5c8098414b18a776dff64b9053b3c2a, written 15:56 IST before any run
+Cases:         all 34 (H01-H34). One run each; the first completed result counts. Nothing changes after this.
+Baseline:      workflows/baseline.json, unchanged since its own lock, on varied/heldout_onefile (documents, then form).
+Why v11:       v10 rejected 3 of 3 correct packets with unfamiliar titles. v11 was tuned on V01-V10 and checked on
+               C04 C05 C23 C26 C35. C35 is still wrong and was left as a known limitation.
+Independence:  titles, labels, names and unrelated pages come from lists v11 was never run on. The same assistant
+               wrote the generator and the workflow, and wrote the held-out lists before v11, so this is not a blind test.
+Not repeated:  v11 was not run on the 30-case C evaluation. Those scores belong to v10 only.
+
+HELD-OUT RUN NOTE, 2026-12-28 16:03 IST
+Three browser tabs ran at once from H05 on. The Playground answered 429 (too many requests) for H20 H21 H22 and
+H32 H33 H34 at the upload step, so no document page was read and those runs did not complete. The files that could be
+saved are in evidence/heldout/rate-limited (H22 and H34 gave no file). These six are rerun once, one at a time, with
+the same frozen workflow. The 28 completed runs stand as they are, right or wrong. They were already known when this was written.
+
+V11 RESULT: 34 held-out cases, status right 22, status and codes right 10, wrongly approved 0, correct packets approved
+1 of 8 (metrics-heldout-v11.txt). The H cases were then used to fix v12, so they are tuning cases from here on.
+
+V12 LOCK, workflow frozen 2026-12-28 16:16 IST, BEFORE the fresh packets were generated
+Workflow:      workflows/final-v12.json   sha256 9c029ff369df3384211925df82a4dd3136703439b941cc7bb2cbd2cb57cbef34
+Collector:     tools/collect.py           sha256 4b11a010d9e9aaf04b75cf8cbfb6d6d1bb25eab457044976110f3af63a998c1d
+Generator:     tools/make_varied.py       sha256 adade585c6e40b445052445506f1d4942fac0080770267030bba17eab54121ed, fresh, seed 20263
+Key:           expected-fresh.csv         sha256 99ab560d676df53bb4a67b5d984ea7bd1bd7c402990c1e97d74f0a89234b8b28, written before any run
+Cases:         all 20 (K01-K20), one completed run each, one at a time. Nothing changes after this.
+Tuned on:      H09 H10 H14 H20 H26 H27 H30 H31 H33 C04 V08 C26 (evidence/v12-tuning). v12a wrongly approved H31; fixed in v12b.
+Independence:  the fresh titles, labels, names and unrelated pages were written after v12a was drafted, by the same
+               assistant, and no version was run on them before this lock. This is not a blind test.
+
+V12 RESULT, 2026-12-28 16:23 IST: 20 fresh cases, status right 16, status and codes right 11, wrongly approved 1 (K03,
+name spelling), correct packets approved 3 of 6. Details in metrics-fresh-v12.txt, runs in evidence/fresh.

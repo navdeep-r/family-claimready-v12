@@ -1,0 +1,21 @@
+﻿id,what was changed,expected status,expected codes,got status,got codes,status right,status and codes right,evidence
+K01,No nomination,ACTION,MISS_N,ACTION,MISS_N,yes,yes,evidence/fresh/K01-v12.json
+K02,Clean,READY,,READY,,yes,yes,evidence/fresh/K02-v12.json
+K03,Near spelling,REVIEW,NAME,READY,,NO,NO,evidence/fresh/K03-v12.json
+K04,Account digits swapped,ACTION,ACCOUNT,ACTION,ACCOUNT READ_F,yes,NO,evidence/fresh/K04-v12.json
+K05,Date digits swapped,ACTION,DATE,ACTION,ACCOUNT DATE READ_F,yes,NO,evidence/fresh/K05-v12.json
+K06,Other claimant,ACTION,CLAIMANT,ACTION,CLAIMANT,yes,yes,evidence/fresh/K06-v12.json
+K07,Wrong UAN,ACTION,UAN,ACTION,UAN,yes,yes,evidence/fresh/K07-v12.json
+K08,Clean,READY,,READY,,yes,yes,evidence/fresh/K08-v12.json
+K09,Death date hidden,REVIEW,READ_D,REVIEW,READ_D READ_F,yes,NO,evidence/fresh/K09-v12.json
+K10,Clean,READY,,REVIEW,READ_F,NO,NO,evidence/fresh/K10-v12.json
+K11,Account hidden,REVIEW,READ_B,REVIEW,ACCOUNT READ_B,yes,NO,evidence/fresh/K11-v12.json
+K12,Unrelated page for bank,ACTION,MISS_B WRONG,ACTION,MISS_B WRONG,yes,yes,evidence/fresh/K12-v12.json
+K13,Clean,READY,,REVIEW,ACCOUNT READ_F,NO,NO,evidence/fresh/K13-v12.json
+K14,Member as holder,ACTION,HOLDER,ACTION,HOLDER READ_F,yes,NO,evidence/fresh/K14-v12.json
+K15,No certificate,ACTION,MISS_D,ACTION,MISS_D,yes,yes,evidence/fresh/K15-v12.json
+K16,Clean,READY,,REVIEW,READ_F,NO,NO,evidence/fresh/K16-v12.json
+K17,Account digit changed,ACTION,ACCOUNT,ACTION,ACCOUNT,yes,yes,evidence/fresh/K17-v12.json
+K18,No bank,ACTION,MISS_B,ACTION,MISS_B,yes,yes,evidence/fresh/K18-v12.json
+K19,Unrelated page for form,ACTION,MISS_F WRONG,ACTION,MISS_F WRONG,yes,yes,evidence/fresh/K19-v12.json
+K20,Clean,READY,,READY,,yes,yes,evidence/fresh/K20-v12.json
